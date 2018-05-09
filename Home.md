@@ -6,5 +6,4 @@ Kodiアドオンとの接続については[API仕様](API仕様)をご覧くだ
 ### 外部プログラムのインストール
 
 事前に[Google Chrome](https://www.google.com/chrome/)、[ChromeDriver](http://chromedriver.chromium.org/downloads)をインストールしてください。
-
 インストール後、[アドオン設定画面](1.アドオン設定)でChromeDriverのパスを設定してください。
