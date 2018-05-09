@@ -1,9 +1,5 @@
-RunPluginビルトイン関数を用いて、他のKodiアドオンから音声合成ハンドラを利用できます。
-以下は _hello_ を音声合成して発話する簡単な実行例です。
-
-<pre>
-xbmc.executebuiltin('RunPlugin(plugin://script.handler.chrome/?text=hello)')
-</pre>
+RunPluginビルトイン関数を用いて、他のKodiアドオンから、指定したページの指定した部分から抽出した画像ファイル、テキストファイルを生成できます。
+音声合成ハンドラがインストールされている場合は、抽出したテキストを音声合成した結果をファイル出力できます。
 
 ### API仕様
 
@@ -27,9 +23,9 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.chrome/?text=hello)')
 ファイル出力の完了を待って次の処理を実行するために、以下のように出力ファイルの有無を確認してください。
 
 <pre>
-# Yahoo! Japanトップページから今日の天気を音声合成してWAVFILEに出力
-url = "http://www.yahoo.co.jp/"
-xpath = "//div[@id='pbwTd'][1]"
+# 京浜急行線の運行情報を音声合成してWAVFILEに出力
+url = "http://unkou.keikyu.co.jp"
+xpath = "//div[contains(@class,'unko-panel'][1]"
 values = {'url':url, 'xpath':xpath, 'wav_file':WAVFILE}
 postdata = urllib.urlencode(values)
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.chrome/?%s)' % (postdata))
