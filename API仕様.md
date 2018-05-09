@@ -27,7 +27,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.chrome/?text=hello)')
 ファイル出力の完了を待って次の処理を実行するために、以下のように出力ファイルの有無を確認してください。
 
 <pre>
-# Yahoo! Japanトップページから今日の天気をWAVFILEに出力
+# Yahoo! Japanトップページから今日の天気を音声合成してWAVFILEに出力
 url = "http://www.yahoo.co.jp/"
 xpath = "//div[@id='pbwTd'][1]"
 values = {'url':url, 'xpath':xpath, 'wav_file':WAVFILE}
