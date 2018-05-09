@@ -26,7 +26,7 @@ RunPluginビルトイン関数を用いて、他のKodiアドオンから、ウ�
 # 京浜急行線の運行情報を音声合成してWAVFILEに出力
 url = "http://unkou.keikyu.co.jp"
 xpath = "//div[contains(@class,'unko-panel'][1]"
-values = {'url':url, 'xpath':xpath, 'wav_file':WAVFILE}
+values = {'url':url, 'xpath':xpath, 'wavfile':WAVFILE}
 postdata = urllib.urlencode(values)
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.chrome/?%s)' % (postdata))
 # WAVFILEの生成を確認
