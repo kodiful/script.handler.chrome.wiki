@@ -1,6 +1,6 @@
 ## Kodiアドオン：Chromeハンドラ
 
-Chromeハンドラは、Google Chrome（ウェブブラウザ）を、ChromeDriverを介してKodiアドオンからコントロールすることで、Kodiアドオンから、ウェブのコンテンツやサービスを利用するためのアドオンです。
+Chromeハンドラは、Google Chrome（ウェブブラウザ）をChromeDriverを介してコントロールすることで、Kodiアドオンからウェブのコンテンツやサービスを利用するためのアドオンです。
 Kodiアドオンとの接続については[API仕様](API仕様)をご覧ください。
 
 ### 外部プログラムのインストール
